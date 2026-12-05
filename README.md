@@ -48,7 +48,7 @@ docker run --rm --platform linux/amd64 -v "$(pwd)/output:/app/output" ghcr.io/ka
 
 ## Data Source
 
-OurAirports, https://ourairports.com/data/
+OurAirports, https://github.com/davidmegginson/ourairports-data
 Libraries: pandas, pytest, PyMySQL
 
 Code license: MIT, see `LICENSE`.
