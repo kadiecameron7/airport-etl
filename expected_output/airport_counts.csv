@@ -1,0 +1,218 @@
+country_code,country_name,airport_count
+US,United States,95
+CN,China,69
+RU,Russia,44
+IN,India,43
+JP,Japan,29
+MX,Mexico,29
+BR,Brazil,28
+IT,Italy,25
+DE,Germany,22
+ES,Spain,21
+ID,Indonesia,19
+KZ,Kazakhstan,19
+FR,France,18
+CA,Canada,17
+GB,United Kingdom,17
+SA,Saudi Arabia,17
+AU,Australia,16
+TR,Turkey,16
+IR,Iran,15
+PH,Philippines,15
+EG,Egypt,14
+AR,Argentina,13
+DZ,Algeria,12
+MA,Morocco,12
+NG,Nigeria,12
+RO,Romania,12
+GR,Greece,11
+PK,Pakistan,11
+PL,Poland,11
+SE,Sweden,11
+ZA,South Africa,11
+FI,Finland,10
+NO,Norway,10
+TH,Thailand,10
+PE,Peru,9
+VN,Vietnam,9
+AE,United Arab Emirates,8
+CL,Chile,8
+KR,South Korea,8
+MY,Malaysia,8
+TW,Taiwan,7
+VE,Venezuela,7
+AT,Austria,6
+BO,Bolivia,6
+CO,Colombia,6
+CU,Cuba,6
+HR,Croatia,6
+IQ,Iraq,6
+UZ,Uzbekistan,6
+DK,Denmark,5
+KH,Cambodia,5
+NL,Netherlands,5
+PT,Portugal,5
+AF,Afghanistan,4
+BA,Bosnia and Herzegovina,4
+BG,Bulgaria,4
+BW,Botswana,4
+CD,Democratic Republic of the Congo,4
+CV,Cape Verde,4
+CZ,Czech Republic,4
+DO,Dominican Republic,4
+EC,Ecuador,4
+ET,Ethiopia,4
+GE,Georgia,4
+IE,Ireland,4
+KE,Kenya,4
+LY,Libya,4
+MG,Madagascar,4
+MZ,Mozambique,4
+NZ,New Zealand,4
+OM,Oman,4
+TJ,Tajikistan,4
+TZ,Tanzania,4
+UA,Ukraine,4
+YE,Yemen,4
+ZM,Zambia,4
+AZ,Azerbaijan,3
+BD,Bangladesh,3
+BE,Belgium,3
+BS,Bahamas,3
+CM,Cameroon,3
+CY,Cyprus,3
+FM,Micronesia,3
+GH,Ghana,3
+GQ,Equatorial Guinea,3
+HN,Honduras,3
+HU,Hungary,3
+JO,Jordan,3
+KG,Kyrgyzstan,3
+LA,Laos,3
+LK,Sri Lanka,3
+LT,Lithuania,3
+MM,Myanmar,3
+MV,Maldives,3
+NP,Nepal,3
+PY,Paraguay,3
+SO,Somalia,3
+TM,Turkmenistan,3
+ZW,Zimbabwe,3
+AM,Armenia,2
+AO,Angola,2
+BF,Burkina Faso,2
+BY,Belarus,2
+CG,Republic of the Congo,2
+CH,Switzerland,2
+CI,Côte d'Ivoire,2
+CR,Costa Rica,2
+EH,Western Sahara (disputed territory),2
+FJ,Fiji,2
+GA,Gabon,2
+GL,Greenland,2
+HT,Haiti,2
+IL,Israel,2
+IS,Iceland,2
+JM,Jamaica,2
+KI,Kiribati,2
+LV,Latvia,2
+MK,North Macedonia,2
+ML,Mali,2
+MN,Mongolia,2
+MR,Mauritania,2
+MW,Malawi,2
+NA,Namibia,2
+PG,Papua New Guinea,2
+RE,Réunion,2
+RS,Serbia,2
+SD,Sudan,2
+SN,Senegal,2
+SY,Syria,2
+TG,Togo,2
+TL,Timor-Leste,2
+TN,Tunisia,2
+TO,Tonga,2
+TT,Trinidad and Tobago,2
+AG,Antigua and Barbuda,1
+AL,Albania,1
+AS,American Samoa,1
+AW,Aruba,1
+BB,Barbados,1
+BH,Bahrain,1
+BI,Burundi,1
+BJ,Benin,1
+BM,Bermuda,1
+BN,Brunei,1
+BQ,Caribbean Netherlands,1
+BT,Bhutan,1
+BZ,Belize,1
+CC,Cocos (Keeling) Islands,1
+CF,Central African Republic,1
+CK,Cook Islands,1
+CW,Curaçao,1
+DJ,Djibouti,1
+EE,Estonia,1
+FO,Faroe Islands,1
+GD,Grenada,1
+GF,French Guiana,1
+GI,Gibraltar,1
+GM,Gambia,1
+GN,Guinea,1
+GP,Guadeloupe,1
+GT,Guatemala,1
+GU,Guam,1
+GW,Guinea-Bissau,1
+GY,Guyana,1
+HK,Hong Kong,1
+IM,Isle of Man,1
+KN,Saint Kitts and Nevis,1
+KP,North Korea,1
+KW,Kuwait,1
+KY,Cayman Islands,1
+LB,Lebanon,1
+LC,Saint Lucia,1
+LR,Liberia,1
+LS,Lesotho,1
+LU,Luxembourg,1
+MD,Moldova,1
+ME,Montenegro,1
+MH,Marshall Islands,1
+MO,Macau,1
+MP,Northern Mariana Islands,1
+MQ,Martinique,1
+MS,Montserrat,1
+MT,Malta,1
+MU,Mauritius,1
+NC,New Caledonia,1
+NE,Niger,1
+NI,Nicaragua,1
+PA,Panama,1
+PF,French Polynesia,1
+PR,Puerto Rico,1
+PW,Palau,1
+QA,Qatar,1
+RW,Rwanda,1
+SB,Solomon Islands,1
+SC,Seychelles,1
+SG,Singapore,1
+SI,Slovenia,1
+SK,Slovakia,1
+SL,Sierra Leone,1
+SR,Suriname,1
+SS,South Sudan,1
+ST,São Tomé and Principe,1
+SV,El Salvador,1
+SX,Sint Maarten,1
+SZ,Eswatini,1
+TC,Turks and Caicos Islands,1
+TD,Chad,1
+UG,Uganda,1
+UY,Uruguay,1
+VC,Saint Vincent and the Grenadines,1
+VG,British Virgin Islands,1
+VI,U.S. Virgin Islands,1
+VU,Vanuatu,1
+WF,Wallis and Futuna,1
+WS,Samoa,1
+XK,Kosovo,1
+YT,Mayotte,1
